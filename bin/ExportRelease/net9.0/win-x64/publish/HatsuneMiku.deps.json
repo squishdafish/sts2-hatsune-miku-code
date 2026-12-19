@@ -1,0 +1,78 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0/win-x64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {},
+    ".NETCoreApp,Version=v9.0/win-x64": {
+      "HatsuneMiku/1.0.0": {
+        "dependencies": {
+          "Alchyr.Sts2.BaseLib": "3.4.7",
+          "Alchyr.Sts2.ModAnalyzers": "0.2.1",
+          "Godot.SourceGenerators": "4.5.1",
+          "GodotSharp": "4.5.1",
+          "Krafs.Publicizer": "2.3.0"
+        },
+        "runtime": {
+          "HatsuneMiku.dll": {}
+        }
+      },
+      "Alchyr.Sts2.BaseLib/3.4.7": {},
+      "Alchyr.Sts2.ModAnalyzers/0.2.1": {},
+      "Godot.SourceGenerators/4.5.1": {},
+      "GodotSharp/4.5.1": {
+        "runtime": {
+          "lib/net8.0/GodotSharp.dll": {
+            "assemblyVersion": "4.5.1.0",
+            "fileVersion": "4.5.1.0"
+          }
+        }
+      },
+      "Krafs.Publicizer/2.3.0": {}
+    }
+  },
+  "libraries": {
+    "HatsuneMiku/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Alchyr.Sts2.BaseLib/3.4.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tQkAUPXJzaDjMMPT2hXVbYGKPqHcsNe/eDtm0/RGyOUG21Rsiu+JkWiM6BIN8RjFDSfHEPZ/e1D3mujuuo5mYw==",
+      "path": "alchyr.sts2.baselib/3.4.7",
+      "hashPath": "alchyr.sts2.baselib.3.4.7.nupkg.sha512"
+    },
+    "Alchyr.Sts2.ModAnalyzers/0.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hiUZueWH2QqAtvrR13aqtlIxpOsByV2mCKmL/wGop2MSrbBxzO7vAJJehkFD6AII0ANE/6XNC+kAywWsiGtwwg==",
+      "path": "alchyr.sts2.modanalyzers/0.2.1",
+      "hashPath": "alchyr.sts2.modanalyzers.0.2.1.nupkg.sha512"
+    },
+    "Godot.SourceGenerators/4.5.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HOHYJQO5A/kzf5CUobeTPOX+JawSvjkDE0v/Fyo4EMYEC2MvCTGUvpJFjqQQmHYLNsiiB7RLVilcnup+jiVfdA==",
+      "path": "godot.sourcegenerators/4.5.1",
+      "hashPath": "godot.sourcegenerators.4.5.1.nupkg.sha512"
+    },
+    "GodotSharp/4.5.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5CFnEHT+FByv5desNHMipz/209SCrWR9CGWFZjGHnXupl1Rw8U8q4nf65/unqZVL97Rx+3J5hskPMoDGaiZL9g==",
+      "path": "godotsharp/4.5.1",
+      "hashPath": "godotsharp.4.5.1.nupkg.sha512"
+    },
+    "Krafs.Publicizer/2.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DjktTgctwxUMhMkWKrRECer3LR1lHzanCOlE4mpinAiY8SfWJq4DG/QitP5h1A+WBjyWHzQSOG+204i3VpO1FA==",
+      "path": "krafs.publicizer/2.3.0",
+      "hashPath": "krafs.publicizer.2.3.0.nupkg.sha512"
+    }
+  }
+}

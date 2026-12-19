@@ -1,0 +1,12 @@
+{
+  "HATSUNEMIKU-TWINTAILS.description": "Gain {Block:diff()} block twice.",
+  "HATSUNEMIKU-TWINTAILS.title": "Twintails",
+  "HATSUNEMIKU-LEEK.description": "Heal {Heal:diff()}, draw {Card:diff()} card.",
+  "HATSUNEMIKU-LEEK.title": "Leek",
+  "HATSUNEMIKU-MELT.description": "",
+  "HATSUNEMIKU-MELT.title": "Melt",
+  "HATSUNEMIKU-OVERFLOWING_WITH_NUTRIENTS.description": "",
+  "HATSUNEMIKU-OVERFLOWING_WITH_NUTRIENTS.title": "OverflowingWithNutrients",
+  "HATSUNEMIKU-SKIP10_SECONDS.description": "",
+  "HATSUNEMIKU-SKIP10_SECONDS.title": "Skip10Seconds"
+}
